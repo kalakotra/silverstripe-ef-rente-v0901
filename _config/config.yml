@@ -1,0 +1,12 @@
+---
+Name: eform-rente-v0901
+---
+# Signature defaults (mm from the top-left corner of the last page, value column of
+# "Unterschrift der antragstellenden Person", Ziffer 13/14).
+# PDFMultiFormPage.SignaturePositionX / SignaturePositionY in the CMS take precedence.
+#
+# Kalakotra\EFormRenteV0901\Model\Submission:
+#   signature_default_x: 76.0
+#   signature_default_y: 254.0
+#   signature_width: 30.0
+#   replacement_font: 'fonts/LiberationSans-Regular.ttf'   # '' = disabled (then values are transliterated to ASCII)
